@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alarmia Gizlilik Politikası</title>
+<meta name="description" content="Alarmia akıllı alarm uygulamasının gizlilik politikası: hangi veri cihazda kalır, ne zaman ve nereye gönderilir.">
+<style>
+  :root {
+    --bg: #141210; --surface: #1F1B18; --surface-high: #2B2520; --outline: #3A322B;
+    --primary: #FF7A2F; --accent: #FFB27A; --moon: #B9A6FF; --success: #6FD08C;
+    --text: #FFF6EC; --text-2: #C9BBAC; --text-3: #948778;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { margin-bottom: 32px; }
+  .brand { color: var(--primary); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 8px 0 8px; }
+  .meta { color: var(--text-3); font-size: 14px; }
+  h2 { font-size: 21px; margin: 40px 0 12px; }
+  h3 { font-size: 17px; margin: 20px 0 6px; color: var(--accent); }
+  p, li { color: var(--text-2); }
+  strong { color: var(--text); }
+  a { color: var(--accent); }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  .card { background: var(--surface); border: 1px solid var(--outline); border-radius: 16px; padding: 20px 22px; margin: 16px 0; }
+  .summary { background: #3A2416; border-color: #5C3A22; }
+  .summary li { color: var(--text); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--outline); }
+  th { color: var(--text); font-weight: 600; }
+  td { color: var(--text-2); }
+  tr:last-child td { border-bottom: none; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; margin-right: 6px; }
+  .stay { background: #1E3326; color: var(--success); }
+  .leave { background: #2A1C3D; color: var(--moon); }
+  footer { margin-top: 48px; color: var(--text-3); font-size: 14px; border-top: 1px solid var(--outline); padding-top: 20px; }
+  @media (max-width: 560px) { h1 { font-size: 28px; } th, td { padding: 8px 4px; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand">Alarmia</div>
+  <h1>Gizlilik Politikası</h1>
+  <div class="meta">Son güncelleme: 11 Aralık 2026</div>
+</header>
+
+<div class="card summary">
+  <strong>Kısaca</strong>
+  <ul>
+    <li>Alarmia'da hesap, reklam, analitik ya da takip aracı yoktur.</li>
+    <li>Alarmların, uyku kayıtların, günlüğün ve istatistiklerin <strong>yalnızca telefonunda</strong> saklanır. Bizim bir sunucumuz yoktur.</li>
+    <li>Telefondan yalnızca iki durumda veri çıkar: "Uyku hakkında sor" ekranına soru yazdığında ve hava durumunu açtığında. İkisi de isteğe bağlıdır, Ayarlar'dan kapatılabilir.</li>
+    <li>Uyku günlüğün, ses kayıtların, sağlık verilerin ve fotoğrafların hiçbir zaman gönderilmez.</li>
+  </ul>
+</div>
+
+<h2>1. Telefonunda kalan veriler</h2>
+<p>Aşağıdakiler yalnızca cihazındaki uygulama veritabanında ve ayarlarında tutulur; bize ya da başka birine gönderilmez:</p>
+<ul>
+  <li>Alarmların, görev ayarların ve alarm sesi seçimlerin</li>
+  <li>Alarm geçmişi: çalma, erteleme, görev denemeleri ve kapatma zamanları (uygulama içi istatistikler ve uyanma ölçümleri için)</li>
+  <li>Uyku kayıtların, gece takibi sonuçları, uyku günlüğü notların ve ruh hâli kayıtların</li>
+  <li>Akıllı saatten okunan uyku ve nabız verileri</li>
+  <li>"Uyku hakkında sor" sohbet geçmişin</li>
+  <li>Fotoğraf görevi için çektiğin referans fotoğraf</li>
+  <li>Uygulama ayarların</li>
+</ul>
+<p>Uygulamayı kaldırdığında bu verilerin tamamı silinir.</p>
+
+<h2>2. Telefondan çıkan veriler</h2>
+
+<h3>"Uyku hakkında sor" (yapay zekâ)</h3>
+<p>Bu ekranı ilk açtığında ne gönderileceği sana gösterilir ve onayın istenir. Ayarlar &gt; Yapay zekâ bölümünden istediğin zaman kapatabilirsin. Soru sorduğunda yalnızca şunlar gönderilir:</p>
+<ul>
+  <li>Yazdığın soru</li>
+  <li>Aynı sohbetteki son 6 soru ve cevap (bağlam için). Acil durum ifadesi içeren sorular hiç gönderilmez; kendi verine dayanan cevapların yerine yalnızca kısa bir not gider.</li>
+  <li>Soruyla eşleşen hazır uyku bilgi kartının metni</li>
+  <li>Uygulamanın kendi hesapladığı hazır bulgu cümlesi ve sayıları (ör. ortalama uyku süresi)</li>
+  <li>Rastgele üretilmiş bir cihaz kimliği. Bu kimlik yalnızca günlük kullanım sınırını saymak içindir; adınla, telefon numaranla ya da cihazının gerçek kimliğiyle bağlantısı yoktur.</li>
+</ul>
+<p>İstek önce Cloudflare Workers üzerinde çalışan aracı bir hizmete gider. Aracı soruları ve cevapları <strong>saklamaz</strong>; yalnızca cihaz kimliğine bağlı günlük istek sayacını tutar ve bu sayaç 2 gün sonra kendiliğinden silinir. Aracı isteği Anthropic'in Claude yapay zekâ servisine iletir ve cevabı geri getirir. Anthropic, API üzerinden gelen verileri kendi <a href="https://www.anthropic.com/legal/privacy">gizlilik politikası</a> ve ticari koşulları çerçevesinde işler.</p>
+<p>Yapay zekâ cevapları tıbbi tavsiye değildir. Uygulama teşhis koymaz, ilaç ya da tedavi önermez.</p>
+
+<h3>Hava durumu</h3>
+<p>Ayarlar'dan hava durumunu açarsan, telefonunun bulduğu yaklaşık konum (enlem ve boylam) ücretsiz hava durumu servisi <a href="https://open-meteo.com/en/terms">Open-Meteo</a>'ya gönderilir. Konumun başka bir amaçla kullanılmaz ve bize iletilmez. Hava durumunu kapatırsan konum hiç okunmaz.</p>
+
+<h3>İnternet bağlantısının kendisi</h3>
+<p>Yukarıdaki iki istekte, internetteki her bağlantıda olduğu gibi, telefonunun IP adresi isteği alan servis (Cloudflare, Open-Meteo) tarafından görülür. Alarmia bu adresi kaydetmez.</p>
+
+<h2>3. Asla gönderilmeyenler</h2>
+<ul>
+  <li>Uyku günlüğü metnin (etiketler cihazda, sözlükle çıkarılır)</li>
+  <li>Mikrofon sesi ve ses kayıtları</li>
+  <li>Ham sensör verileri (hareket, ivmeölçer)</li>
+  <li>Akıllı saat ve sağlık uygulaması verileri</li>
+  <li>Fotoğraflar ve kamera görüntüleri</li>
+  <li>Adın, e-postan, telefon numaran ya da başka kimlik bilgilerin</li>
+</ul>
+
+<h2>4. İzinler ve neden istendikleri</h2>
+<div class="card">
+<table>
+  <tr><th>İzin</th><th>Ne için</th></tr>
+  <tr><td>Bildirimler, alarmlar</td><td>Alarmın zamanında, kilit ekranında ve sessiz modda da çalması</td></tr>
+  <tr><td>Pil kısıtlamasından muafiyet</td><td>Telefonun alarmı arka planda durdurmaması</td></tr>
+  <tr><td>Mikrofon</td><td>Sesli okuma görevi ve gece takibinde horlama tespiti. Ses anlık olarak cihazda işlenir ve kaydedilmez. Yalnızca "olay klipleri"ni kendin açarsan gece başına en fazla 20 kısa klip cihazda saklanır ve 7 gün sonra silinir.</td></tr>
+  <tr><td>Konuşma tanıma</td><td>Sesli okuma görevinde cümleyi doğru okuyup okumadığını anlamak. iPhone'da tanıma cihazda yapılır. Android'de mümkünse cihazda yapılır; telefonun çevrimdışı Türkçe modeli yoksa telefonun kendi konuşma tanıma hizmeti (ör. Google) kullanılabilir.</td></tr>
+  <tr><td>Kamera</td><td>Barkod ve fotoğraf görevleri. Alarm sırasında çekilen kare diske yazılmaz, yalnızca referans fotoğrafla karşılaştırılıp atılır. Barkod okuma cihazda yapılır.</td></tr>
+  <tr><td>Hareket ve adımlar</td><td>Sallama ve adım görevleri, gece takibinde uyku düzeyi tahmini</td></tr>
+  <tr><td>Sağlık / Health Connect</td><td>Akıllı saatin kaydettiği uyku ve nabız verisini okumak (yalnızca okuma; cihazda kalır)</td></tr>
+  <tr><td>Konum (yaklaşık)</td><td>Yalnızca hava durumu açıksa, hava tahmini için</td></tr>
+</table>
+</div>
+<p>İzinlerin hepsi isteğe bağlıdır; vermediğin iznin gerektirdiği özellik çalışmaz, uygulamanın geri kalanı çalışmaya devam eder.</p>
+
+<h2>5. Verilerini yönetmek</h2>
+<ul>
+  <li><strong>Dışa aktarma:</strong> Ayarlar &gt; Veri &gt; Verileri dışa aktar, tüm kayıtlarını telefonuna bir dosya olarak kaydeder.</li>
+  <li><strong>Silme:</strong> Ayarlar &gt; Veri bölümünden istatistikleri sıfırlayabilir, tüm alarmları ya da tüm verileri silebilirsin. Uygulamayı kaldırmak da her şeyi siler.</li>
+  <li><strong>Yapay zekâyı kapatma:</strong> Ayarlar &gt; Yapay zekâ.</li>
+</ul>
+
+<h2>6. Çocuklar</h2>
+<p>Alarmia 13 yaşından küçük çocuklara yönelik değildir ve bilerek çocuklardan veri toplamaz.</p>
+
+<h2>7. Değişiklikler</h2>
+<p>Bu politika değişirse yeni hâli bu sayfada, güncelleme tarihiyle yayımlanır.</p>
+
+<h2>8. İletişim</h2>
+<p>Sorular ve istekler için: <a href="mailto:asudeys.dev@gmail.com">asudeys.dev@gmail.com</a></p>
+
+<footer>Alarmia — görev tabanlı akıllı alarm. Bu sayfa GitHub Pages üzerinde yayımlanır.</footer>
+</main>
+</body>
+</html>
